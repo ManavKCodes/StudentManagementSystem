@@ -1,0 +1,9 @@
+StudentID,Name,Branch,Semester,CGPA,Attendance,Email
+101,Manav Kaushik,COE,3,8.10,92,mkaushik2909@gmail.com
+102,Rahul Sharma,CSE,3,7.80,88,rahul.sharma@example.com
+103,Ananya Verma,ECE,4,8.70,96,ananya.verma@example.com
+104,Arjun Singh,IT,5,6.90,74,arjun.singh@example.com
+105,Priya Nair,ME,2,8.40,90,priya.nair@example.com
+106,Kabir Khan,CSE,6,7.30,81,kabir.khan@example.com
+107,Neha Iyer,COE,5,9.10,98,neha.iyer@example.com
+108,Rohan Mehta,ECE,4,7.10,69,rohan.mehta@example.com

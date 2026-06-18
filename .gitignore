@@ -1,0 +1,15 @@
+# Build outputs
+student_management
+student_management.exe
+*.o
+*.obj
+*.exe
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db

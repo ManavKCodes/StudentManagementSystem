@@ -1,0 +1,46 @@
+Student Management System Report
+================================
+
+Total Students: 8
+Average CGPA  : 7.92
+Highest CGPA  : 9.10
+Lowest CGPA   : 6.90
+Students Above 8 CGPA : 4
+Students Below 75% Attendance : 2
+
+Branch-wise Student Count
+-------------------------
+COE : 2
+CSE : 2
+ECE : 2
+IT : 1
+ME : 1
+
+Top 5 Students Leaderboard
+--------------------------
+1. Neha Iyer | ID: 107 | CGPA: 9.10 | Attendance: 98.00%
+2. Ananya Verma | ID: 103 | CGPA: 8.70 | Attendance: 96.00%
+3. Priya Nair | ID: 105 | CGPA: 8.40 | Attendance: 90.00%
+4. Manav Kaushik | ID: 101 | CGPA: 8.10 | Attendance: 92.00%
+5. Rahul Sharma | ID: 102 | CGPA: 7.80 | Attendance: 88.00%
+
+Scholarship Eligible Students
+-----------------------------
+101 | Manav Kaushik | CGPA: 8.10 | Attendance: 92.00%
+103 | Ananya Verma | CGPA: 8.70 | Attendance: 96.00%
+105 | Priya Nair | CGPA: 8.40 | Attendance: 90.00%
+107 | Neha Iyer | CGPA: 9.10 | Attendance: 98.00%
+
+Placement Eligible Students
+---------------------------
+101 | Manav Kaushik | CGPA: 8.10 | Attendance: 92.00%
+102 | Rahul Sharma | CGPA: 7.80 | Attendance: 88.00%
+103 | Ananya Verma | CGPA: 8.70 | Attendance: 96.00%
+105 | Priya Nair | CGPA: 8.40 | Attendance: 90.00%
+106 | Kabir Khan | CGPA: 7.30 | Attendance: 81.00%
+107 | Neha Iyer | CGPA: 9.10 | Attendance: 98.00%
+
+Attendance Warning List (< 75%)
+-------------------------------
+104 | Arjun Singh | Attendance: 74.00%
+108 | Rohan Mehta | Attendance: 69.00%
